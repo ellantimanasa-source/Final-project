@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scammer vs. Personality</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">R</div>
+          <div>
+            <div class="brand-title">Runway</div>
+            <div class="brand-sub">scam roleplay</div>
+          </div>
+        </div>
+
+        <label class="field-label" for="personality">The target</label>
+        <div class="select-wrap">
+          <select id="personality"></select>
+        </div>
+        <p id="personality-tagline" class="tagline"></p>
+
+        <div class="caller-card">
+          <div class="caller-head">
+            <span class="caller-eyebrow">Incoming call</span>
+            <span class="caller-tag">Suspected scam</span>
+          </div>
+          <div class="caller-name" id="scammer-name">—</div>
+          <div class="caller-sub" id="scammer-tagline"></div>
+        </div>
+
+        <div class="status">
+          <span id="status-dot" class="dot dot-idle"></span>
+          <span id="status-text">Idle</span>
+        </div>
+
+        <button id="connect-btn" class="primary-btn">Place the call</button>
+        <button id="stop-btn" class="secondary-btn" disabled>Hang up</button>
+
+        <div class="hint">
+          A simulated phone call between an AI scammer trying to phish card
+          details and the personality you selected. Sit back and watch.
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="main-header">
+          <h1 id="character-name">—</h1>
+          <p id="character-tagline" class="character-tagline"></p>
+        </header>
+
+        <section id="transcript" class="transcript" aria-live="polite">
+          <div class="empty-state">
+            <div class="empty-title">The phone is ringing.</div>
+            <div class="empty-sub">
+              Press <strong>Place the call</strong> to start the scam attempt.
+            </div>
+          </div>
+        </section>
+
+        <footer class="speaker-bar">
+          <div id="speaker-indicator" class="speaker-indicator idle">
+            <span class="dot-bar"></span>
+            <span class="dot-bar"></span>
+            <span class="dot-bar"></span>
+            <span class="dot-bar"></span>
+            <span class="dot-bar"></span>
+          </div>
+          <div id="speaker-label" class="speaker-label">Idle</div>
+        </footer>
+      </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

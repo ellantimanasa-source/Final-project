@@ -1,0 +1,20 @@
+{
+  "name": "personality-voice-chat",
+  "version": "1.0.0",
+  "description": "Talk to AI characters with their own personalities, powered by the Gemini Live API.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@google/genai": "^1.50.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
